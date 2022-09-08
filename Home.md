@@ -1,3 +1,5 @@
+![](https://i.ebayimg.com/images/g/02IAAOSwtkhhEW4k/s-l500.jpg)
+
 # Welcome to the Soup Wiki!
 Join us in the kitchen as we cook up a brand new ticketing system for College of Charleston.
 
