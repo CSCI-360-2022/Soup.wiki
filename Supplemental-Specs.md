@@ -1,1 +1,1 @@
-stand in
+Team Soup will be using Event Ticketing Services from Shopify. It is an API that allows users to design, sell, and even scan tickets.
