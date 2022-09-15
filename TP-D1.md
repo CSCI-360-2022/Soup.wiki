@@ -1,4 +1,4 @@
-# Use Cases - Fully Dressed
+# Use Cases
 
 1. Registering for an account        
 - https://docs.google.com/spreadsheets/d/1atAoSoUagu9rG3-VuuklzuovL-GNfCn1eJ-ikwl1lYA/edit?usp=sharing 
