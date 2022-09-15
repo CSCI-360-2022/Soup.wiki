@@ -4,7 +4,7 @@
 - https://docs.google.com/spreadsheets/d/1atAoSoUagu9rG3-VuuklzuovL-GNfCn1eJ-ikwl1lYA/edit?usp=sharing 
 
 2. Purchasing a ticket
-- 
+- https://docs.google.com/document/d/1NSHm9fEsdxhwE0jgzbjxXB_X-lVjZ5Kl4PFSfbseDoQ/edit
 
 # Supplemental Specs
 
