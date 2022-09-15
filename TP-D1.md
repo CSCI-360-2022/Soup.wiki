@@ -7,6 +7,10 @@
 - https://docs.google.com/document/d/1NSHm9fEsdxhwE0jgzbjxXB_X-lVjZ5Kl4PFSfbseDoQ/edit?usp=sharing
 
 # Supplemental Specs
+We will be using a Shopify API for ease of use for the customer.
+
+#Glossary
+Event-goers: Our main actors, the customers perusing and buying tickets for COFC games
 
 # Domain Model
 
