@@ -9,7 +9,7 @@
 # Supplemental Specs
 We will be using a Shopify API for ease of use for the customer.
 
-#Glossary
+# Glossary
 Event-goers: Our main actors, the customers perusing and buying tickets for COFC games
 
 # Domain Model
