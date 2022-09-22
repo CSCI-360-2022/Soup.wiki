@@ -37,15 +37,17 @@
 
 | Use Case Name  | Purchase Ticket |
 | ------------- | ------------- |
-| Scope  | Content Cell  |
-|Level||
-|Primary Actor||
-|Stakeholders and Interests||
-|Preconditions||
-|Success Guarantee||
-|Main Success Scenario||
-|Extensions (Alternate Scenario)||
-|Special Requirements||
+| Scope  | The pairing of API and our system |
+|Level|User-goal|
+|Primary Actor|Event-Goers|
+|Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
+|Preconditions|Event-Goer will be on the program/website and will have a ticket in their cart|
+|Success Guarantee|Event Goer will use the shopify API to purchase the ticket and will then have their receipt in their email|
+|Main Success Scenario|1.User clicks the view cart on the website.<br/>2.User clicks check out button and is now using the interface given through shopify<br/>3.User completes transaction through the shopify interface
+|
+|Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely
+|
+|Special Requirements|There are no special requirements for Event-Goer for this use-case|
 
 | Use Case Name  | Return Ticket |
 | ------------- | ------------- |
