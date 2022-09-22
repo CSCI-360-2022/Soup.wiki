@@ -4,20 +4,18 @@
 | Scope  | Ticketing System  |
 |Level|user-goal|
 |Primary Actor|User/Event-goer|
-|Stakeholders and Interests|"- User: Wants to be able to access the event information, purchase tickets, view events ... 
-- School: Wants a software to accuretly display event information, remaing ticket values, and achieve sales
-- Developer: Wants the program to be accurate, successful, and properly function"|
+|Stakeholders and Interests|"- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function"|
 |Preconditions|The user wishes to create a new account and all system requirements are functional|
-|Success Guarantee|The account is properly registered, information stored into a database, and accessability for future use|
+|Success Guarantee|The account is properly registered, information stored into a database, and accessibility for future use|
 |Main Success Scenario|"1. User opens the application
 2. User clicks on ""Register new account""
-3. User enters informatiom including: email and new password
-4. System responds the user that a new account has been succesfully created
+3. User enters information including: email and new password
+4. System responds the user that a new account has been successfully created
 5. User is now prompted to log-in to the application
-6. Using new information, user succesfully logins into the application"|
+6. Using new information, user successfully logins into the application"|
 |Extensions (Alternate Scenario)|"1a. The application is currently down 
     1. The user is how option but to wait until the application is back online
-    2. The develper will be notified of the interference and assist in getting the application back online
+    2. The developer will be notified of the interference and assist in getting the application back online
 
 2a. The ""Register new account"" button is not currently displayed on the application
     1. The user would again have to wait until the application is fixed 
