@@ -47,14 +47,3 @@
 |Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely|
 |Special Requirements|There are no special requirements for Event-Goer for this use-case|
 
-| Use Case Name  | Return Ticket |
-| ------------- | ------------- |
-| Scope  | Content Cell  |
-|Level||
-|Primary Actor||
-|Stakeholders and Interests||
-|Preconditions||
-|Success Guarantee||
-|Main Success Scenario||
-|Extensions (Alternate Scenario)||
-|Special Requirements||
