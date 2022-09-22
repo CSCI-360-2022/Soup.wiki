@@ -14,7 +14,7 @@
 | Use Case Name  | Log In |
 | ------------- | ------------- |
 | Scope  | Content Cell  |
-|Level| Test |
+|Level| |
 |Primary Actor||
 |Stakeholders and Interests||
 |Preconditions||
