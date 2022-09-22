@@ -44,8 +44,7 @@
 |Preconditions|Event-Goer will be on the program/website and will have a ticket in their cart|
 |Success Guarantee|Event Goer will use the shopify API to purchase the ticket and will then have their receipt in their email|
 |Main Success Scenario|1.User clicks the view cart on the website.<br/>2.User clicks check out button and is now using the interface given through shopify<br/>3.User completes transaction through the shopify interface|
-|Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely
-|
+|Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely|
 |Special Requirements|There are no special requirements for Event-Goer for this use-case|
 
 | Use Case Name  | Return Ticket |
