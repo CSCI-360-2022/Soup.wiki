@@ -1,0 +1,5 @@
+-Make An Account
+-Log In
+-Browse Games
+-Purchase Ticket
+-Return Ticket
