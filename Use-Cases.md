@@ -32,7 +32,7 @@
 |Preconditions| Event-Goer has logged in and is ready to browse|
 |Success Guarantee|The user scrolls through the games on display and finds the information they need|
 |Main Success Scenario|1.User sees the games on display <br/> 2. User scrolls up or down to see more games|
-|Extensions (Alternate Scenario)||
+|Extensions (Alternate Scenario)|1a. User clicks on a game to see more information about the game|
 |Special Requirements|User must have the hardware necessary to scroll|
 
 | Use Case Name  | Purchase Ticket |
