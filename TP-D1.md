@@ -14,8 +14,7 @@ The system will also have many non-functional requirements such as:
 - Reliability 
 - Supportability 
 
-# Glossary
-Event-goers: Our main actors, the customers perusing and buying tickets for COFC games
+
 
 # Domain Model
 
