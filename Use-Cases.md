@@ -25,15 +25,15 @@
 
 | Use Case Name  | Browse Games |
 | ------------- | ------------- |
-| Scope  | Content Cell  |
-|Level||
-|Primary Actor||
+| Scope  | Main Page  |
+|Level|user-goal|
+|Primary Actor|Event-Goer|
 |Stakeholders and Interests||
-|Preconditions||
-|Success Guarantee||
-|Main Success Scenario||
+|Preconditions| Event-Goer has logged in and is ready to browse|
+|Success Guarantee|The user scrolls through the games on display and finds the information they need|
+|Main Success Scenario|1.User sees the games on display <br/> 2. User scrolls up or down to see more games|
 |Extensions (Alternate Scenario)||
-|Special Requirements||
+|Special Requirements|User must have the hardware necessary to scroll|
 
 | Use Case Name  | Purchase Ticket |
 | ------------- | ------------- |
