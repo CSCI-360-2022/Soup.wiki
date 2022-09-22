@@ -1,0 +1,117 @@
+
+| Use Case Name  | Registering Account |
+| ------------- | ------------- |
+| Scope  | Ticketing System  |
+|Level|user-goal|
+|Primary Actor|User/Event-goer|
+|Stakeholders and Interests|"- User: Wants to be able to access the event information, purchase tickets, view events ... 
+- School: Wants a software to accuretly display event information, remaing ticket values, and achieve sales
+- Developer: Wants the program to be accurate, successful, and properly function"|
+|Preconditions|The user wishes to create a new account and all system requirements are functional|
+|Success Guarantee|The account is properly registered, information stored into a database, and accessability for future use|
+|Main Success Scenario|"1. User opens the application
+2. User clicks on ""Register new account""
+3. User enters informatiom including: email and new password
+4. System responds the user that a new account has been succesfully created
+5. User is now prompted to log-in to the application
+6. Using new information, user succesfully logins into the application"|
+|Extensions (Alternate Scenario)|"1a. The application is currently down 
+    1. The user is how option but to wait until the application is back online
+    2. The develper will be notified of the interference and assist in getting the application back online
+
+2a. The ""Register new account"" button is not currently displayed on the application
+    1. The user would again have to wait until the application is fixed 
+         1a. Requires the developer to issue a rollback of the application or fix the bug 
+
+3a. The user enters the incorrect information
+     1. After enterting incorrect information the user would unknowingly go to login with their original email 
+         and be denied access
+          1a. The user goes back through the reigstration process with the correct information 
+          1b. The user attempts to contact the database manager to correct the fix
+                 1. The database manager may not have access to overright this error
+
+     2. There is already an account under that email address 
+          1. The user will have to go through the ""reset password"" option to see if they perhaps already have an account
+               1a. If the user does not already have account, they may contact support to attempt to correct the error 
+
+4a. There is an error in creating the new account 
+       1. The account already exists
+                1a. Refer to (3a)
+       2. The application is not responsing 
+                 2. Attempt to refresh the page, and submit another account registration 
+
+5a. User is not prompted to log-in to the application
+       1. A manual return to the login page will be needed by the user 
+
+5b. Application crash 
+       1. Refresh the page and return to the login page and attempt to login 
+
+6a. Login failed 
+       1. Attempt to login again while making sure you are using the correct username + password 
+                 1a. If your password is incorrect, go through the proper chanels to reset your password
+                 1b. If your password that you are entering matches the password used when registering for the account, user 
+                       may need to reach out to support to fix the error 
+"|
+|Special Requirements|"1. User must enter a password of at least length (8) with 1 special character 
+2. User may need to verify account
+3. User may need to complete a ""human-verification"""|
+
+| Use Case Name  | Log In |
+| ------------- | ------------- |
+| Scope  | Content Cell  |
+|Level||
+|Primary Actor||
+|Stakeholders and Interests||
+|Preconditions||
+|Success Guarantee||
+|Main Success Scenario||
+|Extensions (Alternate Scenario)||
+|Special Requirements||
+
+| Use Case Name  | Browse Games |
+| ------------- | ------------- |
+| Scope  | Content Cell  |
+|Level||
+|Primary Actor||
+|Stakeholders and Interests||
+|Preconditions||
+|Success Guarantee||
+|Main Success Scenario||
+|Extensions (Alternate Scenario)||
+|Special Requirements||
+
+| Use Case Name  | Purchase Ticket |
+| ------------- | ------------- |
+| Scope  | Content Cell  |
+|Level||
+|Primary Actor||
+|Stakeholders and Interests||
+|Preconditions||
+|Success Guarantee||
+|Main Success Scenario||
+|Extensions (Alternate Scenario)||
+|Special Requirements||
+
+| Use Case Name  | Return Ticket |
+| ------------- | ------------- |
+| Scope  | Content Cell  |
+|Level||
+|Primary Actor||
+|Stakeholders and Interests||
+|Preconditions||
+|Success Guarantee||
+|Main Success Scenario||
+|Extensions (Alternate Scenario)||
+|Special Requirements||
+
+| Use Case Name  | View Ticket |
+| ------------- | ------------- |
+| Scope  | Content Cell  |
+|Level||
+|Primary Actor||
+|Stakeholders and Interests||
+|Preconditions||
+|Success Guarantee||
+|Main Success Scenario||
+|Extensions (Alternate Scenario)||
+|Special Requirements||
