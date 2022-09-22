@@ -1,7 +1,7 @@
 
 ![registeringAccountSeq](https://user-images.githubusercontent.com/28304985/191816825-f806a341-c423-4b8a-a25f-6c371dc22176.png)
 </br>
--Log In
+![logInSeq](https://user-images.githubusercontent.com/28304985/191837353-320fd261-e89a-40c3-8dad-4927dc4844a7.png)
 </br>
 -Browse Games
 </br>
