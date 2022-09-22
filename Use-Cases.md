@@ -58,15 +58,3 @@
 |Main Success Scenario||
 |Extensions (Alternate Scenario)||
 |Special Requirements||
-
-| Use Case Name  | View Ticket |
-| ------------- | ------------- |
-| Scope  | Content Cell  |
-|Level||
-|Primary Actor||
-|Stakeholders and Interests||
-|Preconditions||
-|Success Guarantee||
-|Main Success Scenario||
-|Extensions (Alternate Scenario)||
-|Special Requirements||
