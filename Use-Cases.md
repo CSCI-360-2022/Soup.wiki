@@ -28,7 +28,7 @@
 | Scope  | Main Page  |
 |Level|user-goal|
 |Primary Actor|Event-Goer|
-|Stakeholders and Interests||
+|Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
 |Preconditions| Event-Goer has logged in and is ready to browse|
 |Success Guarantee|The user scrolls through the games on display and finds the information they need|
 |Main Success Scenario|1.User sees the games on display <br/> 2. User scrolls up or down to see more games|
