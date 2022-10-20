@@ -1,4 +1,4 @@
-Misuse case name: Denial of Service
+Misuse case name: Denial of Service /n
 Summary: A Bad Actor attempts to attack the log in system by using a script to log into our system repeatedly thus depleting our server resources and becoming a denial of service to other actors.
 Author: Catherine Perry
 Preconditions
