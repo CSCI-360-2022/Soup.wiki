@@ -6,11 +6,9 @@ Author: Catherine Perry
 
 Preconditions: Bad Actor is on website
 
-Basic path: 1) Bad Actor navigates to log in page
-
-            2) Bad Actor attempts to DDoS our page using the log in page
-
-            3) Our system mitigates this by buffering log in attempts with a reCAPTCHA, a captcha service provided by Google
+Basic path: 1) Bad Actor navigates to log in page<br>
+            2) Bad Actor attempts to DDoS our page using the log in page<br>
+            3) Our system mitigates this by buffering log in attempts with a reCAPTCHA, a captcha service provided by Google<br>
            
 Alternative paths: 1) Bad Actor backs out before attacking
 
@@ -24,8 +22,7 @@ Author: Catherine Perry
 
 Preconditions: Misuser is on the page
 
-Basic path: 1) While browsing the user misreads the time or date of the game
-
-            2) Our system will mitigate this by using fonts that are easy to read and have contrast with the background
+Basic path: 1) While browsing the user misreads the time or date of the game<br>
+2) Our system will mitigate this by using fonts that are easy to read and have contrast with the background
 
 Alternative paths:
