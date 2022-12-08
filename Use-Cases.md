@@ -56,6 +56,7 @@
 |Preconditions|Event-Goer will be on the program/website and will have a ticket in their cart|
 |Success Guarantee|Event Goer will enter in their |
 |Main Success Scenario|1.User clicks the view cart on the website.<br/>2.User clicks check out button and is now on the payment page<br/>3.User completes transaction by entering in their card information and pressing Pay|
-|Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely|
-|Special Requirements|The user must enter a valid email to achieve the main success scenario|
+|Extensions (Alternate Scenario)|4a. User has not fulfilled the requirements<br/>1.The systems requirements will remain red until the user has fulfilled them, including:<br/>a. Valid card length<br/>b. Security Code<br/>c. Expiration Date<br/>2. User will repeat step 3 and 4 <br/>
+|
+|Special Requirements|The user must fill in valid information and meet the requirements|
 
