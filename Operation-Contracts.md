@@ -18,3 +18,7 @@ Cross References: Use Cases: Purchase Ticket<br/>
 Preconditions: Event-Goer will be logged on the program/website and will have a ticket in their cart<br/>
 Post-conditions: Event-Goer has purchased a ticket and the receipt is in their email<br/>
 <br/>
+Operation: Add to Cart<br/>
+Cross References: Use case: Add to Cart<br/>
+Preconditions: Even-Goer is on the home page and has an event they would like to add with >= 1 ticket remaining. <br/>
+Post-conditions: Event-Goers event that added is displayed in their cart <br/>
