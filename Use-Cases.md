@@ -55,8 +55,7 @@
 |Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
 |Preconditions|Event-Goer will be on the program/website and will have a ticket in their cart|
 |Success Guarantee|Event Goer will enter in their |
-|Main Success Scenario|1.User clicks the view cart on the website.<br/>2.User clicks check out button and is now on the payment page<br/>3.User completes transaction by entering in their card information and pressing Pay|
-|Extensions (Alternate Scenario)|4a. User has not fulfilled the requirements<br/>1.The systems requirements will remain red until the user has fulfilled them, including:<br/>a. Valid card length<br/>b. Security Code<br/>c. Expiration Date<br/>2. User will repeat step 3 and 4 <br/>
-|
+|Main Success Scenario|1.User clicks the cart icon in the top right of their screen<br/>2.User is redirected to the cart page where they can view the events in their cart and their total cost<br/>3.User fills out necessary information and clicks “pay”<br/>4. After fulfilling the requirements, the user is redirected to the successful payment screen.|
+|Extensions (Alternate Scenario)|4a. User has not fulfilled the requirements<br/>1.The systems requirements will remain red until the user has fulfilled them, including:<br/>a. Valid card length<br/>b. Security Code<br/>c. Expiration Date<br/>2. User will repeat step 3 and 4 <br/>|
 |Special Requirements|The user must fill in valid information and meet the requirements|
 
