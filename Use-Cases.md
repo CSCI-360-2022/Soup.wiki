@@ -31,8 +31,7 @@
 |Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
 |Preconditions| Event-Goer has logged in and is ready to browse|
 |Success Guarantee|The user scrolls through the games on display and finds the information they need|
-|Main Success Scenario|1.User opens the home page <br/> 2. User see’s events sectioned by event category (sport)<br/> 3. User scrolls up or down to see more categories
-<br/> 4. User scrolls sideways to see more events within those categories|
+|Main Success Scenario|1.User opens the home page <br/> 2. User see’s events sectioned by event category (sport)<br/> 3. User scrolls up or down to see more categories<br/>4. User scrolls sideways to see more events within those categories|
 |Extensions (Alternate Scenario)|4a. User cannot scroll sideways <br />1. There is no more events to be viewed, user has access to all visible events within that category 
 |
 |Special Requirements|User must have the hardware necessary to scroll|
