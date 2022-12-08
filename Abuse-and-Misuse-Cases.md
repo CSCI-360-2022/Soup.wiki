@@ -4,7 +4,7 @@ Author: Catherine Perry<br>
 Preconditions: Bad Actor is on website<br>
 Basic path: 1) Bad Actor navigates to log in page<br>
 &emsp; &emsp; &emsp; &emsp; 2) Bad Actor attempts to DDoS our page using the log in page<br>
-&emsp; &emsp; &emsp; &emsp;  3) Our system mitigates this by buffering log in attempts with a reCAPTCHA, a captcha service provided by Google<br>
+&emsp; &emsp; &emsp; &emsp;  3) Our system mitigates this by forcing standards into the password, such as length and special characters<br>
 Alternative paths: 1) Bad Actor backs out before attacking
 
 
