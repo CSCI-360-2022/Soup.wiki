@@ -35,6 +35,18 @@
 |Extensions (Alternate Scenario)|1a. User clicks on a game to see more information about the game|
 |Special Requirements|User must have the hardware necessary to scroll|
 
+| Use Case Name  | Add to Cart |
+| ------------- | ------------- |
+| Scope  | The Cart and Main Page |
+|Level|User-goal|
+|Primary Actor|Event-Goers|
+|Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
+|Preconditions|Event-Goer will have browsed games and seen one they would like to select|
+|Success Guarantee|Event-Goer will have added a ticket to their cart |
+|Main Success Scenario|1..User clicks the add button under a game<br/>2.The ticket is added to the cart|
+|Extensions (Alternate Scenario)|3a  If the user wants to take out the ticket they do from the cart page|
+|Special Requirements|There are no special requirements for Event-Goer for this use-case|
+
 | Use Case Name  | Purchase Ticket |
 | ------------- | ------------- |
 | Scope  | The Cart and Payment Page |
@@ -45,5 +57,5 @@
 |Success Guarantee|Event Goer will enter in their |
 |Main Success Scenario|1.User clicks the view cart on the website.<br/>2.User clicks check out button and is now on the payment page<br/>3.User completes transaction by entering in their card information and pressing Pay|
 |Extensions (Alternate Scenario)|2a user can back out and continue to peruse tickets and games<br/>2b user can close application and exit the transaction entirely|
-|Special Requirements|There are no special requirements for Event-Goer for this use-case|
+|Special Requirements|The user must enter a valid email to achieve the main success scenario|
 
