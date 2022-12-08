@@ -1,8 +1,11 @@
 
-![registeringAccountSeq](https://user-images.githubusercontent.com/28304985/191816825-f806a341-c423-4b8a-a25f-6c371dc22176.png)
+![register a account](https://user-images.githubusercontent.com/28304985/206533536-0019bbb5-b29e-4e0e-8544-6e5b22e984f5.png)
 <br/>
-![logInSeq](https://user-images.githubusercontent.com/28304985/191837353-320fd261-e89a-40c3-8dad-4927dc4844a7.png)
+![login](https://user-images.githubusercontent.com/28304985/206533631-1c1535ce-17e2-4d8d-9ce0-b470c3d5d011.png)
 <br/>
-![browseGamesSeq](https://user-images.githubusercontent.com/28304985/191837797-c03b8ceb-89fe-4591-ba01-5772ab255fa2.png)
+![browse games](https://user-images.githubusercontent.com/28304985/206533725-ecb1e968-bdb5-4e83-a1b8-c3171d2c5b4b.png)
 <br/>
-![purchasingTicketSeq](https://user-images.githubusercontent.com/28304985/191818111-ca43a392-90a4-4923-beea-7457d29007c4.png)
+![add to cart](https://user-images.githubusercontent.com/28304985/206533819-78c896e6-6095-413a-aeb9-016c44402d74.png)
+<br/>
+![purchase Ticket](https://user-images.githubusercontent.com/28304985/206533878-9cb2a71a-915c-47a7-9207-3dca5f14164c.png)
+<br/>
