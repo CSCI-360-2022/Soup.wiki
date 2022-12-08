@@ -31,8 +31,10 @@
 |Stakeholders and Interests|- User: Wants to be able to access the event information, purchase tickets, and view events. <br/>- School: Wants a software to accurately display event information, remaining ticket values, and achieve sales <br/>- Developer: Wants the program to be accurate, successful, and properly function|
 |Preconditions| Event-Goer has logged in and is ready to browse|
 |Success Guarantee|The user scrolls through the games on display and finds the information they need|
-|Main Success Scenario|1.User sees the games on display <br/> 2. User scrolls up or down to see more games|
-|Extensions (Alternate Scenario)|1a. User clicks on a game to see more information about the game|
+|Main Success Scenario|1.User opens the home page <br/> 2. User see’s events sectioned by event category (sport)<br/> 3. User scrolls up or down to see more categories
+<br/> 4. User scrolls sideways to see more events within those categories|
+|Extensions (Alternate Scenario)|4a. User cannot scroll sideways <br />1. There is no more events to be viewed, user has access to all visible events within that category 
+|
 |Special Requirements|User must have the hardware necessary to scroll|
 
 | Use Case Name  | Add to Cart |
@@ -45,7 +47,7 @@
 |Success Guarantee|Event-Goer will have added a ticket to their cart |
 |Main Success Scenario|1..User clicks the add button under a game<br/>2.The ticket is added to the cart|
 |Extensions (Alternate Scenario)|3a  If the user wants to take out the ticket they do from the cart page|
-|Special Requirements|There are no special requirements for Event-Goer for this use-case|
+|Special Requirements|There is at least 1 ticket remaining for that event |
 
 | Use Case Name  | Purchase Ticket |
 | ------------- | ------------- |
