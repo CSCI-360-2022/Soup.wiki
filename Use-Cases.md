@@ -24,9 +24,8 @@
      1. The user will have to wait until the application is back online and then repeat step 2<br/>
 4a. User is not redirected<br/>
 1. If the user is not redirected then the have entered incorrect information<br/>
-2. Repeat step 3<br/>
- |
-| Special Requirements  | 1. The user has to enter their proper username and password                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+2. Repeat step 3<br/>|
+| Special Requirements  | 1. The user has to enter their proper username and password|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           
 
 | Use Case Name  | Browse Games |
 | ------------- | ------------- |
