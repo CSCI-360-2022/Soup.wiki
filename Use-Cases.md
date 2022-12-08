@@ -9,13 +9,13 @@
 |Success Guarantee|The account is properly registered, information stored into a database, and accessibility for future use|
 |Main Success Scenario|"1. User clicks on “Register” <br/>2.  User is redirected to the registration form""<br/>3. User enters information including: Name, Username, Password, filling the password attributes<br/>4. User submits the application<br/>5. System returns user to home page<br/>|
 |Extensions (Alternate Scenario)|3a. User does not fill the password requirements<br/>
-1. The system will let the user know if they have filled the requirements yet by changing the requirements to green.<br/>
-a. 15 characters<br/>
-b. One upper case<br/>
-c. One lower<br/>
-d. Number<br/>
-Special Character<br/>
-2. Repeat step 3<br/>|
+1. The system will let the user know if they have filled the requirements yet by changing the requirements to green.
+a. 15 characters
+b. One upper case
+c. One lower
+d. Number
+Special Character
+2. Repeat step 3
 |Special Requirements|1. User enters a valid password that fulfills password requirements shown on screen|
 
 | Use Case Name         | Log In                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
